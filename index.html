@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandun Wijerathne | Senior Web Engineer &amp; IT Admin</title>
+    <meta name="description" content="Portfolio of Sandun Wijerathne, a Senior IT Systems &amp; Network Administrator and Senior Web Engineer specialising in scalable infrastructure and digital solutions.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="scroll-progress" class="scroll-progress"></div>
+    <canvas id="particles-canvas" class="particles-canvas"></canvas>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-ring"></div>
+        <div class="loader-text">Initialising&nbsp;…</div>
+    </div>
+
+    <!-- Mouse Glow -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Ambient BG -->
+    <div class="ambient-bg bg-1"></div>
+    <div class="ambient-bg bg-2"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-mark">SW.</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home"       class="nav-link active">Home</a></li>
+                <li><a href="#about"      class="nav-link">Expertise</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#portfolio"  class="nav-link">Portfolio</a></li>
+                <li><a href="#education"  class="nav-link">Education</a></li>
+                <li><a href="#contact"    class="nav-btn">Contact Me</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ═══════════ HERO ═══════════ -->
+        <section class="hero" id="home">
+            <div class="section-glow" style="top:-100px;left:-100px;"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="availability-badge">
+                        <span class="pulse-dot"></span>
+                        Available for new opportunities
+                    </div>
+
+                    <h1 class="hero-title" id="hero-title">
+                        Building reliable <span class="grad-text">systems</span><br>
+                        and scalable <span class="grad-text">web solutions</span>.
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Hi, I'm <strong>Sandun Wijerathne</strong>. A Senior IT Systems &amp; Network Administrator
+                        and Web Engineer with <strong>7+&nbsp;years</strong> of experience bridging the gap between
+                        robust infrastructure and seamless digital experiences.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#experience" class="btn btn-primary" id="btn-view-exp">View Experience</a>
+                        <a href="https://linkedin.com/in/sandun-wijerathne" target="_blank" class="btn btn-secondary" id="btn-linkedin">LinkedIn Profile</a>
+                    </div>
+                </div>
+
+                <div class="hero-stats fade-up delay-2">
+                    <div class="stat-card">
+                        <div class="stat-value" data-count="7">0</div>
+                        <div class="stat-label">Years of<br>Experience</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" data-count="100" data-suffix="K">0</div>
+                        <div class="stat-label">Monthly Traffic<br>Scaled</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" data-count="45" data-suffix="%">0</div>
+                        <div class="stat-label">Downtime<br>Reduction</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" data-count="50" data-suffix="+">0</div>
+                        <div class="stat-label">Projects<br>Delivered</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════ EXPERTISE ═══════════ -->
+        <section class="section about" id="about">
+            <div class="section-glow" style="top:50%;right:-200px;transform:translateY(-50%);"></div>
+            <div class="container">
+                <div class="section-header fade-up">
+                    <div class="section-divider"></div>
+                    <h2 class="section-title">Core Expertise</h2>
+                    <p class="section-desc">A comprehensive blend of system administration, web engineering, and infrastructure security.</p>
+                </div>
+
+                <div class="expertise-grid">
+                    <div class="expertise-card fade-up">
+                        <div class="ec-icon">🖥️</div>
+                        <h3>Systems &amp; Infrastructure</h3>
+                        <p>Configuring and managing Linux/Windows servers, cPanel/WHM environments, and cloud deployments with a focus on high availability and zero-downtime deployments.</p>
+                        <ul class="skill-tags">
+                            <li>Linux &amp; Windows OS</li><li>Server Admin</li><li>Disaster Recovery</li><li>DNS Management</li><li>cPanel/WHM</li>
+                        </ul>
+                    </div>
+
+                    <div class="expertise-card fade-up delay-1">
+                        <div class="ec-icon">⚙️</div>
+                        <h3>Web Engineering</h3>
+                        <p>Developing scalable, high-performance digital solutions using modern web technologies and robust backend architectures that serve thousands of concurrent users.</p>
+                        <ul class="skill-tags">
+                            <li>PHP / Java</li><li>JavaScript</li><li>HTML5/CSS3</li><li>MySQL</li><li>REST APIs</li>
+                        </ul>
+                    </div>
+
+                    <div class="expertise-card fade-up delay-2">
+                        <div class="ec-icon">🔒</div>
+                        <h3>Security &amp; Performance</h3>
+                        <p>Implementing rigorous security audits, SSL/TLS configurations, automated backup strategies, and real-time system monitoring to reduce downtime significantly.</p>
+                        <ul class="skill-tags">
+                            <li>Firewall Management</li><li>Security Audits</li><li>SSL/TLS</li><li>Performance Tuning</li>
+                        </ul>
+                    </div>
+
+                    <div class="expertise-card fade-up delay-1">
+                        <div class="ec-icon">☁️</div>
+                        <h3>Cloud &amp; Networking</h3>
+                        <p>Designing and overseeing enterprise cloud deployments, managing global DNS architectures, and architecting secure, scalable network infrastructures.</p>
+                        <ul class="skill-tags">
+                            <li>Cloud Computing</li><li>DNS Architecture</li><li>VPN</li><li>Network Design</li>
+                        </ul>
+                    </div>
+
+                    <div class="expertise-card fade-up delay-2">
+                        <div class="ec-icon">📊</div>
+                        <h3>Digital Strategy &amp; SEO</h3>
+                        <p>Engineering data-driven SEO strategies and digital marketing architectures that consistently scale organic traffic and measurable business growth.</p>
+                        <ul class="skill-tags">
+                            <li>SEO Strategy</li><li>Analytics</li><li>Business Intelligence</li><li>Content Architecture</li>
+                        </ul>
+                    </div>
+
+                    <div class="expertise-card fade-up delay-3">
+                        <div class="ec-icon">🚀</div>
+                        <h3>DevOps &amp; Automation</h3>
+                        <p>Automating infrastructure provisioning, deployments, and backup pipelines to increase engineering velocity and reliability across all environments.</p>
+                        <ul class="skill-tags">
+                            <li>CI/CD Pipelines</li><li>Bash Scripting</li><li>Automation</li><li>Monitoring</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════ EXPERIENCE ═══════════ -->
+        <section class="section experience" id="experience">
+            <div class="section-glow" style="bottom:-100px;left:-100px;"></div>
+            <div class="container">
+                <div class="section-header fade-up">
+                    <div class="section-divider"></div>
+                    <h2 class="section-title">Professional Experience</h2>
+                    <p class="section-desc">My career journey in building and maintaining enterprise-grade IT solutions.</p>
+                </div>
+
+                <div class="timeline">
+
+                    <!-- Role 1 -->
+                    <div class="timeline-item fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="role-title">Senior Web Developer</h3>
+                                    <h4 class="company-name">IWD IT Solutions (Pvt) Ltd</h4>
+                                </div>
+                                <span class="role-date">08/2019 — Present</span>
+                            </div>
+                            <ul class="role-details">
+                                <li>Developed and implemented client service programs with tailored web solutions, <strong>expanding the client base by 40%</strong>.</li>
+                                <li>Implemented system monitoring and automated backup solutions, <strong>reducing infrastructure downtime by 45%</strong>.</li>
+                                <li>Administered cPanel/WHM environments for 10+ critical client sites, maintaining <strong>99.9% uptime SLA</strong>.</li>
+                                <li>Collaborated with IT teams on rigorous security audits, SSL certificate deployments, and seamless server migrations.</li>
+                                <li>Architected multi-tenant MySQL database schemas supporting high-concurrency workloads.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Role 2 -->
+                    <div class="timeline-item fade-up delay-1">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="role-title">Technical Lead (Part Time)</h3>
+                                    <h4 class="company-name">Eeron — Digital Marketing &amp; IT Solutions</h4>
+                                </div>
+                                <span class="role-date">01/2020 — 04/2021</span>
+                            </div>
+                            <ul class="role-details">
+                                <li>Directed cross-functional efforts in Web/Mobile Development, Cloud Computing, and Business Intelligence.</li>
+                                <li>Engineered SEO strategies that scaled monthly organic traffic from 0 to <strong>100,000 within a single year</strong>.</li>
+                                <li>Oversaw enterprise cloud deployments and managed global DNS architectures for high-profile clients.</li>
+                                <li>Architected and delivered domain and secure email server setups ensuring enterprise-grade deliverability.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════ PORTFOLIO ═══════════ -->
+        <section class="section portfolio" id="portfolio">
+            <div class="section-glow" style="top:50%;left:-200px;transform:translateY(-50%);"></div>
+            <div class="container">
+                <div class="section-header fade-up">
+                    <div class="section-divider"></div>
+                    <h2 class="section-title">Selected Portfolio</h2>
+                    <p class="section-desc">A showcase of successfully delivered websites, web platforms, and custom digital architectures.</p>
+                </div>
+
+                <!-- Search and Filters -->
+                <div class="portfolio-controls fade-up">
+                    <div class="search-box">
+                        <input type="text" id="portfolio-search" placeholder="Search projects by name or domain...">
+                        <span class="search-icon">🔍</span>
+                    </div>
+                    <div class="filter-tabs" id="portfolio-filters">
+                        <button class="filter-btn active" data-category="all">All Projects <span class="count-badge">245</span></button>
+                        <button class="filter-btn" data-category="Corporate, Tech & Finance">Corporate &amp; Tech <span class="count-badge">91</span></button>
+                        <button class="filter-btn" data-category="Health, Wellness &amp; Medical">Health &amp; Medical <span class="count-badge">46</span></button>
+                        <button class="filter-btn" data-category="Real Estate &amp; Local Services">Real Estate &amp; Local <span class="count-badge">37</span></button>
+                        <button class="filter-btn" data-category="Travel, Hospitality &amp; Leisure">Travel &amp; Food <span class="count-badge">36</span></button>
+                        <button class="filter-btn" data-category="E-Commerce &amp; Retail">E-Commerce <span class="count-badge">20</span></button>
+                        <button class="filter-btn" data-category="Education, NGO &amp; Community">Edu &amp; Community <span class="count-badge">15</span></button>
+                    </div>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="portfolio-grid" id="portfolio-grid">
+                    <!-- Cards rendered dynamically via JS -->
+                </div>
+
+                <!-- Pagination/Load More -->
+                <div class="portfolio-load-more fade-up" id="load-more-container">
+                    <button class="btn btn-secondary" id="btn-load-more">Load More Projects</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════ EDUCATION ═══════════ -->
+        <section class="section education" id="education">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <div class="section-divider"></div>
+                    <h2 class="section-title">Education &amp; Qualifications</h2>
+                    <p class="section-desc">Academic foundations and professional certifications underpinning my technical expertise.</p>
+                </div>
+
+                <div class="edu-grid">
+                    <div class="edu-card fade-up">
+                        <div class="edu-year">2023 — 2024</div>
+                        <h3 class="edu-degree">MSc. Advanced Software Engineering</h3>
+                        <div class="edu-school">Kingston University, London</div>
+                    </div>
+                    <div class="edu-card fade-up delay-1">
+                        <div class="edu-year">2018 — 2023</div>
+                        <h3 class="edu-degree">BSc. in Software Engineering</h3>
+                        <div class="edu-school">Java Institute for Advance Technology, Sri Lanka</div>
+                    </div>
+                    <div class="edu-card fade-up delay-2">
+                        <div class="edu-year">Professional Certification</div>
+                        <h3 class="edu-degree">Higher Diploma in Software Engineering</h3>
+                        <div class="edu-school">Scottish Qualification Authority</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════ CONTACT ═══════════ -->
+        <footer class="section contact" id="contact">
+            <div class="section-glow" style="top:50%;left:50%;transform:translate(-50%,-50%);"></div>
+            <div class="container contact-container fade-up">
+                <h2 class="contact-title">Let's build something exceptional.</h2>
+                <p class="contact-desc">Currently open for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+
+                <a href="mailto:sandunwijerathne1@gmail.com" class="btn btn-primary btn-large" id="btn-say-hello">Say Hello</a>
+
+                <div class="social-links">
+                    <a href="https://linkedin.com/in/sandun-wijerathne" target="_blank">LinkedIn</a>
+                    <a href="https://stackoverflow.com/users/8558047" target="_blank">StackOverflow</a>
+                    <a href="mailto:sandunwijerathne1@gmail.com">Email</a>
+                </div>
+
+                <div class="copyright">
+                    &copy; 2025 Sandun Wijerathne. Designed with precision.
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="js/sites-data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/portfolio.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Directory | Sandun Wijerathne</title>
+    <meta name="description" content="Complete project directory of Sandun Wijerathne, displaying all 245 successfully delivered websites and custom digital architectures in a high-density, searchable layout.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="scroll-progress" class="scroll-progress"></div>
+    <canvas id="particles-canvas" class="particles-canvas"></canvas>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-ring"></div>
+        <div class="loader-text">Loading Catalog&nbsp;…</div>
+    </div>
+
+    <!-- Mouse Glow -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Ambient BG -->
+    <div class="ambient-bg bg-1"></div>
+    <div class="ambient-bg bg-2"></div>
+
+    <!-- Top Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-mark">SW.</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">Expertise</a></li>
+                <li><a href="index.html#experience" class="nav-link">Experience</a></li>
+                <li><a href="index.html#portfolio" class="nav-link active">Portfolio</a></li>
+                <li><a href="index.html#education" class="nav-link">Education</a></li>
+                <li><a href="index.html#contact" class="nav-btn">Contact Me</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main style="padding-top: 4rem;">
+        <!-- Hero Section -->
+        <section class="all-projects-hero">
+            <div class="container">
+                <div class="back-home-wrapper fade-up">
+                    <a href="index.html#portfolio" class="back-home-link" id="btn-back-home">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="transform: rotate(180deg); transition: transform 0.3s;">
+                            <path d="M5 13h11.86l-5.43 5.43 1.42 1.42L21.14 12l-8.29-8.29-1.42 1.42L16.86 11H5v2z"/>
+                        </svg>
+                        Back to Showcase
+                    </a>
+                </div>
+
+                <h1 class="catalog-title fade-up">Project Directory</h1>
+                <p class="catalog-subtitle fade-up">
+                    A high-density search index mapping <strong>245 active sites</strong> designed, developed, or optimized. Use the filters below to instantly navigate the portfolio.
+                </p>
+
+                <!-- Statistics Banner -->
+                <div class="catalog-stats-wrapper fade-up">
+                    <div class="catalog-stat-item">
+                        <div class="catalog-stat-value" id="stat-active-count">0</div>
+                        <div class="catalog-stat-label">Matching</div>
+                    </div>
+                    <div class="catalog-stat-item">
+                        <div class="catalog-stat-value" id="stat-total-count">245</div>
+                        <div class="catalog-stat-label">Total Sites</div>
+                    </div>
+                </div>
+
+                <!-- Controls -->
+                <div class="catalog-controls fade-up">
+                    <div class="search-box">
+                        <input type="text" id="catalog-search" placeholder="Search by name, category, or domain...">
+                        <span class="search-icon">🔍</span>
+                    </div>
+
+                    <div class="filter-tabs" id="catalog-filters">
+                        <button class="filter-btn active" data-category="all">All Sites <span class="count-badge">245</span></button>
+                        <button class="filter-btn" data-category="Corporate, Tech & Finance">Corporate &amp; Tech <span class="count-badge">91</span></button>
+                        <button class="filter-btn" data-category="Health, Wellness &amp; Medical">Health &amp; Medical <span class="count-badge">46</span></button>
+                        <button class="filter-btn" data-category="Real Estate &amp; Local Services">Real Estate &amp; Local <span class="count-badge">37</span></button>
+                        <button class="filter-btn" data-category="Travel, Hospitality &amp; Leisure">Travel &amp; Food <span class="count-badge">36</span></button>
+                        <button class="filter-btn" data-category="E-Commerce &amp; Retail">E-Commerce <span class="count-badge">20</span></button>
+                        <button class="filter-btn" data-category="Education, NGO &amp; Community">Edu &amp; Community <span class="count-badge">15</span></button>
+                    </div>
+                </div>
+
+                <!-- Grid -->
+                <div class="compact-grid" id="catalog-grid">
+                    <!-- Loaded dynamically via js/all-projects.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="section contact" id="contact" style="padding-top: 4rem; padding-bottom: 3rem;">
+            <div class="container contact-container" style="padding: 2rem;">
+                <div class="social-links" style="margin-top: 1rem;">
+                    <a href="https://linkedin.com/in/sandun-wijerathne" target="_blank">LinkedIn</a>
+                    <a href="https://stackoverflow.com/users/8558047" target="_blank">StackOverflow</a>
+                    <a href="mailto:sandunwijerathne1@gmail.com">Email</a>
+                </div>
+                <div class="copyright" style="margin-top: 2rem;">
+                    &copy; 2025 Sandun Wijerathne. Designed with precision.
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="js/sites-data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/all-projects.js"></script>
+</body>
+</html>
