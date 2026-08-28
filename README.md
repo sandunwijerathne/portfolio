@@ -2,8 +2,8 @@
 
 Personal portfolio site for **Sandun Wijerathne**, a Senior IT Systems & Network Administrator and Web Engineer. A single-page, animated showcase covering expertise, professional experience, education, and a searchable/filterable catalog of 245+ delivered client projects.
 
-Live repo: sandunwijerathne.github.io/portfolio
-
+Live repo: [sandunwijerathne.github.io/portfolio
+](https://sandunwijerathne.github.io/portfolio/)
 ## Features
 
 - **Hero section** with animated stat counters (years of experience, traffic scaled, downtime reduction, projects delivered).
